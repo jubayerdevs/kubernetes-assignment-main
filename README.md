@@ -168,13 +168,6 @@ Review the changes with `git diff` and commit them after local validation.
 ```bash
 git log --oneline
 ```
-
-## 11. Conclusion
-
-The code corrections are prepared, but local Kind execution and screenshots remain to be completed. This assignment provides practical experience in Kubernetes troubleshooting, container image building, deployment configuration, RBAC permissions, service discovery, pod readiness, traffic management and deployment strategies.
-
-It also demonstrated the importance of monitoring actual application behavior instead of relying only on successful builds or Kubernetes resource creation.
-
 **Repository:** https://github.com/jubayerdevs/kubernetes-assignment-main
 
 **Author:** Jubayer Ahmed
