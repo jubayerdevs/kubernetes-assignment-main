@@ -144,19 +144,6 @@ Screenshots must be captured from the local Kind cluster after running each scen
 
 Save screenshots in `screenshots/`:
 
-| Screenshot | Capture evidence |
-|---|---|
-| S1 `S1-make-up.png` | Successful `make up` output and dashboard-ready message |
-| S2 `S2-pods-services.png` | `kubectl get pods,svc -n color-demo` |
-| S3 `S3-recreate.png` | Recreate strategy and its transition |
-| S4 `S4-rolling-update.png` | Old and new versions overlapping during rollout |
-| S5 `S5-rolling-rollback.png` | Failed v4 rollout and successful rollback |
-| S6 `S6-blue-green.png` | Blue/green pods and traffic after switching |
-| S7 `S7-canary.png` | Stable/canary pods and traffic share |
-| S8 `S8-bad-canary.png` | Bad canary errors followed by abort |
-| S9 `S9-e2e.png` | Terminal output showing `ALL STRATEGIES PASSED` |
-
-After capturing them, commit the files under `screenshots/` and confirm the links render in this README.
 
 ## 9. End-to-End Testing
 
