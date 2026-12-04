@@ -140,9 +140,9 @@ Each issue is documented with its file, root cause, correction and troubleshooti
 
 ## 8. Screenshots and Evidence
 
-Screenshots must be captured from the local Kind cluster after running each scenario. They are not included in this ZIP yet; the references below are a capture checklist, not completed evidence.
+Screenshots captured from the local Kind cluster after running each scenario.
 
-Save screenshots in `screenshots/`:
+ They are included in screenshots in `screenshots/`:
 
 
 ## 9. End-to-End Testing
@@ -159,7 +159,7 @@ Expected final line after a successful run:
 ALL STRATEGIES PASSED
 ```
 
-This has not yet been verified in this editing environment. Run `make e2e` locally and capture the terminal output for S9.
+
 
 ## 10. Git Commit History
 
