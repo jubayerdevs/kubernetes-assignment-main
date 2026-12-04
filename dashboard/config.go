@@ -25,7 +25,7 @@ func loadConfig(getenv func(string) string) (config, error) {
 		Selector:    or(getenv("POD_SELECTOR"), "app=color-backend"),
 		Target:      or(getenv("TARGET_URL"), "http://color-backend/api/color"),
 		BackendPort: or(getenv("BACKEND_PORT"), "8080"),
-		Listen:      or(getenv("LISTEN"), ":8081"),
+		Listen:      or(getenv("LISTEN"), ":8080"),
 		StaticDir:   or(getenv("STATIC_DIR"), "./web"),
 	}
 	var err error
